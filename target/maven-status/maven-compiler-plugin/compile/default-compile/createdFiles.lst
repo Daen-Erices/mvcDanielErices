@@ -1,0 +1,13 @@
+com\mycompany\mvcdanielerices\MvcDanielErices.class
+modelo\interfaces\funciones.class
+vista\VistaEliminarProducto.class
+controlador\EliminarDelInventario.class
+controlador\interfaces\Comando.class
+vista\VistaInventario.class
+modelo\Inventario.class
+vista\VistaBuscarNombre.class
+vista\VistaAgregarProducto.class
+controlador\BuscarProducto.class
+controlador\ValidacionUsusario.class
+modelo\Producto.class
+controlador\AgregarAlInventario.class

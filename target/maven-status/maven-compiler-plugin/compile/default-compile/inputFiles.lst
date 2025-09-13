@@ -1,0 +1,13 @@
+C:\Users\deric\OneDrive\Documentos\NetBeansProjects\mvcDanielErices\src\main\java\com\mycompany\mvcdanielerices\MvcDanielErices.java
+C:\Users\deric\OneDrive\Documentos\NetBeansProjects\mvcDanielErices\src\main\java\controlador\AgregarAlInventario.java
+C:\Users\deric\OneDrive\Documentos\NetBeansProjects\mvcDanielErices\src\main\java\controlador\BuscarProducto.java
+C:\Users\deric\OneDrive\Documentos\NetBeansProjects\mvcDanielErices\src\main\java\controlador\EliminarDelInventario.java
+C:\Users\deric\OneDrive\Documentos\NetBeansProjects\mvcDanielErices\src\main\java\controlador\interfaces\Comando.java
+C:\Users\deric\OneDrive\Documentos\NetBeansProjects\mvcDanielErices\src\main\java\controlador\ValidacionUsusario.java
+C:\Users\deric\OneDrive\Documentos\NetBeansProjects\mvcDanielErices\src\main\java\modelo\interfaces\funciones.java
+C:\Users\deric\OneDrive\Documentos\NetBeansProjects\mvcDanielErices\src\main\java\modelo\Inventario.java
+C:\Users\deric\OneDrive\Documentos\NetBeansProjects\mvcDanielErices\src\main\java\modelo\Producto.java
+C:\Users\deric\OneDrive\Documentos\NetBeansProjects\mvcDanielErices\src\main\java\vista\VistaAgregarProducto.java
+C:\Users\deric\OneDrive\Documentos\NetBeansProjects\mvcDanielErices\src\main\java\vista\VistaBuscarNombre.java
+C:\Users\deric\OneDrive\Documentos\NetBeansProjects\mvcDanielErices\src\main\java\vista\VistaEliminarProducto.java
+C:\Users\deric\OneDrive\Documentos\NetBeansProjects\mvcDanielErices\src\main\java\vista\VistaInventario.java
